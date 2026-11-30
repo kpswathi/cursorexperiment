@@ -1,0 +1,14 @@
+{
+  "id": "gen-hf-b966e1ab60",
+  "title": "Hugging Face model: mistralai/Mistral-Multimodal-Embed-1B",
+  "date": "2026-11-18",
+  "summary": "Public model card for mistralai/Mistral-Multimodal-Embed-1B (feature-extraction).",
+  "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+  "source": "Hugging Face/mistralai",
+  "companyIds": [
+    "mistral"
+  ],
+  "modelIds": [],
+  "sourceType": "huggingface",
+  "generated": true
+}

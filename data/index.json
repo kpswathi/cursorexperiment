@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:16:06Z",
+  "generatedAt": "2026-11-30T18:41:16Z",
   "companies": [
     {
       "id": "01ai",
@@ -1955,6 +1955,108 @@
   ],
   "news": [
     {
+      "id": "gen-blog-2db767bb8e",
+      "title": "Grok 4 Jul 2025",
+      "date": "2026-11-30",
+      "source": "xAI",
+      "companyIds": [
+        "xai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-blog-954a71b68d",
+      "title": "Grok 2 Aug 2024",
+      "date": "2026-11-30",
+      "source": "xAI",
+      "companyIds": [
+        "xai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-blog-baadbfb1b2",
+      "title": "Grok 1.5 Mar 2024",
+      "date": "2026-11-30",
+      "source": "xAI",
+      "companyIds": [
+        "xai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-blog-dbd65cf0b1",
+      "title": "Grok 1 Mar 2024",
+      "date": "2026-11-30",
+      "source": "xAI",
+      "companyIds": [
+        "xai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-blog-f5f44eb67a",
+      "title": "Grok 3 Feb 2025",
+      "date": "2026-11-30",
+      "source": "xAI",
+      "companyIds": [
+        "xai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-3032eb2f1a",
+      "title": "Edge AI in wonderland",
+      "date": "2026-11-30",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-39c5aa0c08",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "date": "2026-11-30",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-4dbb5820bd",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "date": "2026-11-30",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-56ed04547c",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "date": "2026-11-30",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-7d9b2122ca",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "date": "2026-11-30",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-e1c113cf7e",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "date": "2026-11-30",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
       "id": "gen-rss-2d7f8b4f84",
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "date": "2026-11-27",
@@ -2337,6 +2439,16 @@
       "source": "GitHub/openai/openai-python",
       "companyIds": [
         "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-hf-b966e1ab60",
+      "title": "Hugging Face model: mistralai/Mistral-Multimodal-Embed-1B",
+      "date": "2026-11-18",
+      "source": "Hugging Face/mistralai",
+      "companyIds": [
+        "mistral"
       ],
       "generated": true
     },
