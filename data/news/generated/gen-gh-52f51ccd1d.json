@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-52f51ccd1d",
+  "title": "openai/openai-python v3.62.0",
+  "date": "2026-12-01",
+  "summary": "## [3.62.0](https://github.com/openai/openai-python/compare/v3.61.0...v3.62.0) (2026-12-01)\n\n\n### Features\n\n* **api:** add health alert rules and notification retrieval ([#4355](https://github.com/openai/openai-python/issues/4355)) ([e5718c0](https://github.com/openai/openai-python/commit/e5718c0b5c68ec078d72e644eeec99dc9a3710d1))\n* **examples:** improve standalone examples and add live checks ([#",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}

@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-14da512e6f",
+  "title": "openai/openai-python v3.62.1",
+  "date": "2026-12-02",
+  "summary": "## [3.62.1](https://github.com/openai/openai-python/compare/v3.62.0...v3.62.1) (2026-12-02)\n\n\n### Chores\n\n* upgrade ty to 1.0.0 ([#4356](https://github.com/openai/openai-python/issues/4356)) ([7e007e7](https://github.com/openai/openai-python/commit/7e007e76464183632788b6a9af840646a66249ea))",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.62.1",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}

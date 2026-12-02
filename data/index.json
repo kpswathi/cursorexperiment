@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:41:16Z",
+  "generatedAt": "2026-12-02T01:35:26Z",
   "companies": [
     {
       "id": "01ai",
@@ -1955,6 +1955,72 @@
   ],
   "news": [
     {
+      "id": "gen-gh-14da512e6f",
+      "title": "openai/openai-python v3.62.1",
+      "date": "2026-12-02",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-gh-52f51ccd1d",
+      "title": "openai/openai-python v3.62.0",
+      "date": "2026-12-01",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-5568840391",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "date": "2026-12-01",
+      "source": "Google DeepMind",
+      "companyIds": [
+        "google-deepmind"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-574d73863e",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "date": "2026-12-01",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-64c64f6e04",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "date": "2026-12-01",
+      "source": "Google DeepMind",
+      "companyIds": [
+        "google-deepmind"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-8ce253a3f8",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "date": "2026-12-01",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-9481c9bad7",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "date": "2026-12-01",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
       "id": "gen-blog-2db767bb8e",
       "title": "Grok 4 Jul 2025",
       "date": "2026-11-30",
@@ -2005,6 +2071,16 @@
       "generated": true
     },
     {
+      "id": "gen-gh-fc1f21cfce",
+      "title": "openai/openai-python v3.61.0",
+      "date": "2026-11-30",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
       "id": "gen-rss-3032eb2f1a",
       "title": "Edge AI in wonderland",
       "date": "2026-11-30",
@@ -2018,6 +2094,16 @@
       "date": "2026-11-30",
       "source": "Hugging Face",
       "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-42e75c4eea",
+      "title": "People must remain in control of the future",
+      "date": "2026-11-30",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
       "generated": true
     },
     {
@@ -2041,6 +2127,14 @@
     {
       "id": "gen-rss-7d9b2122ca",
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "date": "2026-11-30",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-e093bb0035",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
       "date": "2026-11-30",
       "source": "Hugging Face",
       "companyIds": [],

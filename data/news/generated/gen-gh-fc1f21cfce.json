@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-fc1f21cfce",
+  "title": "openai/openai-python v3.61.0",
+  "date": "2026-11-30",
+  "summary": "## [3.61.0](https://github.com/openai/openai-python/compare/v3.60.0...v3.61.0) (2026-11-30)\n\n\n### Features\n\n* **api:** deprecate Evals and saved prompt references ([#4351](https://github.com/openai/openai-python/issues/4351)) ([d46cf5b](https://github.com/openai/openai-python/commit/d46cf5be1ca1e71d5bfb1c4828dec9ff93c45dd5))\n\n\n### Bug Fixes\n\n* honor module base URL changes for WebSocket connection",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}
