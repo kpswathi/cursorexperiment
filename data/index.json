@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:35:26Z",
+  "generatedAt": "2026-12-03T06:33:23Z",
   "companies": [
     {
       "id": "01ai",
@@ -1955,10 +1955,142 @@
   ],
   "news": [
     {
+      "id": "gen-blog-276e5717ea",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "date": "2026-12-03",
+      "source": "Anthropic",
+      "companyIds": [
+        "anthropic"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-gh-80c530e41c",
+      "title": "openai/openai-python v3.63.0",
+      "date": "2026-12-03",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-89c5d2b005",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "date": "2026-12-03",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
       "id": "gen-gh-14da512e6f",
       "title": "openai/openai-python v3.62.1",
       "date": "2026-12-02",
       "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-gh-e2f22e1437",
+      "title": "openai/openai-python v3.62.2",
+      "date": "2026-12-02",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-1892b127ca",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "date": "2026-12-02",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-257bab04e1",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "date": "2026-12-02",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-472e764eb8",
+      "title": "Bringing dots to more people in ChatGPT",
+      "date": "2026-12-02",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-622a06fa28",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "date": "2026-12-02",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-94e1925493",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "date": "2026-12-02",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-97eeb16efc",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "date": "2026-12-02",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-a7ba952ed8",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "date": "2026-12-02",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-d477ee79a8",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "date": "2026-12-02",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-f2921a4160",
+      "title": "The demand for frontier intelligence",
+      "date": "2026-12-02",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-f9f78bf750",
+      "title": "Momentic builds software tests that adapt as products change",
+      "date": "2026-12-02",
+      "source": "OpenAI",
       "companyIds": [
         "openai"
       ],
@@ -2549,6 +2681,16 @@
     {
       "id": "gen-rss-0c3c8b23c6",
       "title": "Introducing Gemini 4 Neon",
+      "date": "2026-11-18",
+      "source": "Google DeepMind",
+      "companyIds": [
+        "google-deepmind"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-10efd2d033",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
       "date": "2026-11-18",
       "source": "Google DeepMind",
       "companyIds": [

@@ -1,0 +1,14 @@
+{
+  "id": "gen-blog-276e5717ea",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "date": "2026-12-03",
+  "summary": "Discovered on Anthropic (https://www.anthropic.com/news).",
+  "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+  "source": "Anthropic",
+  "companyIds": [
+    "anthropic"
+  ],
+  "modelIds": [],
+  "sourceType": "blog",
+  "generated": true
+}

@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-e2f22e1437",
+  "title": "openai/openai-python v3.62.2",
+  "date": "2026-12-02",
+  "summary": "## [3.62.2](https://github.com/openai/openai-python/compare/v3.62.1...v3.62.2) (2026-12-02)\n\n\n### Bug Fixes\n\n* **api:** support websockets 17 in the realtime extra ([#4359](https://github.com/openai/openai-python/issues/4359)) ([358c61e](https://github.com/openai/openai-python/commit/358c61e59107a7ce7c304c12c8e7ec28a84c65e0))",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}
