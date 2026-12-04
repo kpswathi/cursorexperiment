@@ -1,0 +1,14 @@
+{
+  "id": "gen-hf-97303a965c",
+  "title": "Hugging Face model: Qwen/Qwen4-35B-A3B-FP8",
+  "date": "2026-12-03",
+  "summary": "Public model card for Qwen/Qwen4-35B-A3B-FP8 (image-text-to-text).",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+  "source": "Hugging Face/Qwen",
+  "companyIds": [
+    "alibaba-qwen"
+  ],
+  "modelIds": [],
+  "sourceType": "huggingface",
+  "generated": true
+}

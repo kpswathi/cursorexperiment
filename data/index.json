@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:33:23Z",
+  "generatedAt": "2026-12-04T14:29:38Z",
   "companies": [
     {
       "id": "01ai",
@@ -1955,6 +1955,14 @@
   ],
   "news": [
     {
+      "id": "gen-rss-dbb2285f26",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "date": "2026-12-04",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
       "id": "gen-blog-276e5717ea",
       "title": "Joint statement on transition to post-quantum cryptography",
       "date": "2026-12-03",
@@ -1975,11 +1983,69 @@
       "generated": true
     },
     {
+      "id": "gen-hf-97303a965c",
+      "title": "Hugging Face model: Qwen/Qwen4-35B-A3B-FP8",
+      "date": "2026-12-03",
+      "source": "Hugging Face/Qwen",
+      "companyIds": [
+        "alibaba-qwen"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-hf-d7c31a9336",
+      "title": "Hugging Face model: Qwen/Qwen4-35B-A3B",
+      "date": "2026-12-03",
+      "source": "Hugging Face/Qwen",
+      "companyIds": [
+        "alibaba-qwen"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-66a22631f3",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "date": "2026-12-03",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
       "id": "gen-rss-89c5d2b005",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "date": "2026-12-03",
       "source": "Hugging Face",
       "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-c794660dc5",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "date": "2026-12-03",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-cf4c73d793",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "date": "2026-12-03",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-ec02305e0a",
+      "title": "How we measure alignment",
+      "date": "2026-12-03",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
       "generated": true
     },
     {
@@ -2280,6 +2346,14 @@
       "companyIds": [
         "openai"
       ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-8e49ed9772",
+      "title": "Evaluating agents entirely on the Hub",
+      "date": "2026-11-28",
+      "source": "Hugging Face",
+      "companyIds": [],
       "generated": true
     },
     {
