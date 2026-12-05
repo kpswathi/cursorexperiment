@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-578c3e5361",
+  "title": "openai/openai-python v3.64.0",
+  "date": "2026-12-05",
+  "summary": "## [3.64.0](https://github.com/openai/openai-python/compare/v3.63.0...v3.64.0) (2026-12-05)\n\n\n### ⚠ BREAKING CHANGES\n\n* **api:** Type checkers can flag direct `provider.region` access even for bucket-only callers. At runtime, reading it on a custom endpoint raises `AttributeError`. Check `provider.type != \"custom_endpoint\"` first. ([#4374](https://github.com/openai/openai-python/issues/4374))\n\n###",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}
