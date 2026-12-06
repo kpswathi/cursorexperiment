@@ -1,0 +1,14 @@
+{
+  "id": "gen-rss-819f28e69b",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "date": "2026-12-05",
+  "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "source": "OpenAI",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "rss",
+  "generated": true
+}

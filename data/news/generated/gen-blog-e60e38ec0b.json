@@ -1,0 +1,14 @@
+{
+  "id": "gen-blog-e60e38ec0b",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses",
+  "date": "2026-12-06",
+  "summary": "Discovered on Anthropic (https://www.anthropic.com/news).",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "source": "Anthropic",
+  "companyIds": [
+    "anthropic"
+  ],
+  "modelIds": [],
+  "sourceType": "blog",
+  "generated": true
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:20:56Z",
+  "generatedAt": "2026-12-06T15:23:51Z",
   "companies": [
     {
       "id": "01ai",
@@ -1955,6 +1955,16 @@
   ],
   "news": [
     {
+      "id": "gen-blog-e60e38ec0b",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses",
+      "date": "2026-12-06",
+      "source": "Anthropic",
+      "companyIds": [
+        "anthropic"
+      ],
+      "generated": true
+    },
+    {
       "id": "gen-gh-578c3e5361",
       "title": "openai/openai-python v3.64.0",
       "date": "2026-12-05",
@@ -1969,6 +1979,16 @@
       "title": "openai/openai-python v3.65.0",
       "date": "2026-12-05",
       "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-819f28e69b",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "date": "2026-12-05",
+      "source": "OpenAI",
       "companyIds": [
         "openai"
       ],
