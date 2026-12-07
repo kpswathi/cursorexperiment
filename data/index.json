@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:23:51Z",
+  "generatedAt": "2026-12-07T18:45:23Z",
   "companies": [
     {
       "id": "01ai",
@@ -1954,6 +1954,14 @@
     }
   ],
   "news": [
+    {
+      "id": "gen-rss-40bcf391c4",
+      "title": "Harness Adapters for All, Now!",
+      "date": "2026-12-07",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
     {
       "id": "gen-blog-e60e38ec0b",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses",
