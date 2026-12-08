@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-8163210f65",
+  "title": "openai/openai-python v3.66.0",
+  "date": "2026-12-07",
+  "summary": "## [3.66.0](https://github.com/openai/openai-python/compare/v3.65.0...v3.66.0) (2026-12-07)\n\n\n### Features\n\n* **api:** add moderation options to image edits ([#4380](https://github.com/openai/openai-python/issues/4380)) ([22bb481](https://github.com/openai/openai-python/commit/22bb48120f0835d23f049e198f95dcb29d982c2f))\n* **api:** add subagent token usage ([#4373](https://github.com/openai/openai-p",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}
