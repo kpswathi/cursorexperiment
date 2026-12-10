@@ -1,0 +1,14 @@
+{
+  "id": "gen-rss-59e896b56e",
+  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "date": "2026-12-10",
+  "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+  "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+  "source": "Google DeepMind",
+  "companyIds": [
+    "google-deepmind"
+  ],
+  "modelIds": [],
+  "sourceType": "rss",
+  "generated": true
+}

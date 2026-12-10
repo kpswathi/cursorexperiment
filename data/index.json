@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:12:09Z",
+  "generatedAt": "2026-12-10T22:08:29Z",
   "companies": [
     {
       "id": "01ai",
@@ -1955,6 +1955,114 @@
   ],
   "news": [
     {
+      "id": "gen-rss-1bfd07aab8",
+      "title": "Accurate, robust transcription for real-world audio",
+      "date": "2026-12-10",
+      "source": "Google DeepMind",
+      "companyIds": [
+        "google-deepmind"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-26704865ba",
+      "title": "Honoring human rights defenders",
+      "date": "2026-12-10",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-2a964702e7",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "date": "2026-12-10",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-349bca1a08",
+      "title": "Phonon TTS now speaks 15 languages",
+      "date": "2026-12-10",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-3b535143f8",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "date": "2026-12-10",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-59e896b56e",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "date": "2026-12-10",
+      "source": "Google DeepMind",
+      "companyIds": [
+        "google-deepmind"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-6038bf24f1",
+      "title": "Investing in San Francisco",
+      "date": "2026-12-10",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-869e6acd58",
+      "title": "Additional privacy information for Australian users",
+      "date": "2026-12-10",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-cf110853a2",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "date": "2026-12-10",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-d144f5d457",
+      "title": "The Open Data Behind Nemotron Models",
+      "date": "2026-12-10",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-f213d469e5",
+      "title": "Accelerating Color’s beta development with open models",
+      "date": "2026-12-10",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-f21ee4ef23",
+      "title": "Reconstructing molecular structures with AI",
+      "date": "2026-12-10",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
       "id": "gen-rss-26005cd2c6",
       "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
       "date": "2026-12-09",
@@ -1971,8 +2079,28 @@
       "generated": true
     },
     {
+      "id": "gen-rss-550e879ddd",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "date": "2026-12-09",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
       "id": "gen-rss-cb517d005a",
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "date": "2026-12-09",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-e76431827b",
+      "title": "How much water and electricity does AI use?",
       "date": "2026-12-09",
       "source": "OpenAI",
       "companyIds": [
