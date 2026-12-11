@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:08:29Z",
+  "generatedAt": "2026-12-11T23:00:16Z",
   "companies": [
     {
       "id": "01ai",
@@ -1954,6 +1954,72 @@
     }
   ],
   "news": [
+    {
+      "id": "gen-blog-27d1cb96a5",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "date": "2026-12-11",
+      "source": "Anthropic",
+      "companyIds": [
+        "anthropic"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-gh-f695382f50",
+      "title": "openai/openai-python v3.67.0",
+      "date": "2026-12-11",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-34019ad799",
+      "title": "Easing power grid congestion",
+      "date": "2026-12-11",
+      "source": "Google DeepMind",
+      "companyIds": [
+        "google-deepmind"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-347d71f1c4",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "date": "2026-12-11",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-51f2b3cffc",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "date": "2026-12-11",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-a0beaac744",
+      "title": "Introducing GPT‑6.3 Astra",
+      "date": "2026-12-11",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-e9e709dd79",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "date": "2026-12-11",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
     {
       "id": "gen-rss-1bfd07aab8",
       "title": "Accurate, robust transcription for real-world audio",

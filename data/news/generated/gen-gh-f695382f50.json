@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-f695382f50",
+  "title": "openai/openai-python v3.67.0",
+  "date": "2026-12-11",
+  "summary": "## [3.67.0](https://github.com/openai/openai-python/compare/v3.66.0...v3.67.0) (2026-12-11)\n\n\n### Features\n\n* **api:** add GPT-6.3 Astra to Responses and Chat Completions ([ecdc740](https://github.com/openai/openai-python/commit/ecdc740dbc468a3e85192e12d1655c3fa1aa3789))\n* **api:** add hosted and client-side video reads ([ecdc740](https://github.com/openai/openai-python/commit/ecdc740dbc468a3e8519",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}
