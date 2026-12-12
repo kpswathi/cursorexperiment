@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:00:16Z",
+  "generatedAt": "2026-12-12T21:45:58Z",
   "companies": [
     {
       "id": "01ai",
@@ -1954,6 +1954,16 @@
     }
   ],
   "news": [
+    {
+      "id": "gen-gh-49936675bb",
+      "title": "openai/openai-python v3.68.0",
+      "date": "2026-12-12",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
     {
       "id": "gen-blog-27d1cb96a5",
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
