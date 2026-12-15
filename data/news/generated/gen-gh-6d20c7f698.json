@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-6d20c7f698",
+  "title": "openai/openai-python v3.69.1",
+  "date": "2026-12-14",
+  "summary": "## [3.69.1](https://github.com/openai/openai-python/compare/v3.69.0...v3.69.1) (2026-12-14)\n\n\n### Bug Fixes\n\n* **api:** document two deprecated Responses model aliases ([#4413](https://github.com/openai/openai-python/issues/4413)) ([a9fe185](https://github.com/openai/openai-python/commit/a9fe185c33fc402bde188713d475505b64162730))\n\n\n### Chores\n\n* **api:** use native constants for additional fixed s",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}

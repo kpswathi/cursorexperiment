@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-a989f20316",
+  "title": "openai/openai-python v3.69.0",
+  "date": "2026-12-14",
+  "summary": "## [3.69.0](https://github.com/openai/openai-python/compare/v3.68.0...v3.69.0) (2026-12-12)\n\n\n### Features\n\n* expose retry waits and call summaries in Python ([#4404](https://github.com/openai/openai-python/issues/4404)) ([249599d](https://github.com/openai/openai-python/commit/249599d8c6a48288735a5815cbabbd52c03f13de))",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}

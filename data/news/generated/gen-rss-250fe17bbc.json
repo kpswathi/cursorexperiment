@@ -1,0 +1,14 @@
+{
+  "id": "gen-rss-250fe17bbc",
+  "title": "Meet Skydive",
+  "date": "2026-12-14",
+  "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+  "url": "https://openai.com/index/meet-skydive",
+  "source": "OpenAI",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "rss",
+  "generated": true
+}

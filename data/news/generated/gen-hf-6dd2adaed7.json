@@ -1,0 +1,14 @@
+{
+  "id": "gen-hf-6dd2adaed7",
+  "title": "Hugging Face model: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "date": "2026-12-12",
+  "summary": "Public model card for deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text).",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "source": "Hugging Face/deepseek-ai",
+  "companyIds": [
+    "deepseek"
+  ],
+  "modelIds": [],
+  "sourceType": "huggingface",
+  "generated": true
+}
