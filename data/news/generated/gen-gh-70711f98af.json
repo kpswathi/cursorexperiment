@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-70711f98af",
+  "title": "openai/openai-python v3.71.0",
+  "date": "2026-12-16",
+  "summary": "## [3.71.0](https://github.com/openai/openai-python/compare/v3.70.0...v3.71.0) (2026-12-16)\n\n\n### Features\n\n* **api:** manage organization webhook endpoints ([#4431](https://github.com/openai/openai-python/issues/4431)) ([4084de6](https://github.com/openai/openai-python/commit/4084de629c05c2ded31825c0a4371b72d833dee6))\n\n\n### Bug Fixes\n\n* **api:** correct model choices in request documentation ([#4",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}
