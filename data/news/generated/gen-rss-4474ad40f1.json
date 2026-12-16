@@ -1,0 +1,14 @@
+{
+  "id": "gen-rss-4474ad40f1",
+  "title": "Dynamic Weird Machine Programming",
+  "date": "2026-12-15",
+  "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "source": "OpenAI",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "rss",
+  "generated": true
+}
