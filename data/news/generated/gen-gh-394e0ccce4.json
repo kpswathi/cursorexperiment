@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-394e0ccce4",
+  "title": "openai/openai-python v3.72.0",
+  "date": "2026-12-16",
+  "summary": "## [3.72.0](https://github.com/openai/openai-python/compare/v3.71.0...v3.72.0) (2026-12-16)\n\n\n### Features\n\n* **api:** expose agent session outcome status ([#4426](https://github.com/openai/openai-python/issues/4426)) ([43ed97a](https://github.com/openai/openai-python/commit/43ed97a9f81357944cdb16a380eeaf811767eb4c))\n* **api:** support agent session outcome commands and events ([#4435](https://git",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:50:20Z",
+  "generatedAt": "2026-12-17T12:36:26Z",
   "companies": [
     {
       "id": "01ai",
@@ -1955,6 +1955,16 @@
   ],
   "news": [
     {
+      "id": "gen-rss-3bf7f4bcff",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "date": "2026-12-17",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
       "id": "gen-blog-03613f4dee",
       "title": "Advancing the Model Hardware Standard with Arm",
       "date": "2026-12-16",
@@ -1981,6 +1991,16 @@
       "source": "Anthropic",
       "companyIds": [
         "anthropic"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-gh-394e0ccce4",
+      "title": "openai/openai-python v3.72.0",
+      "date": "2026-12-16",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
       ],
       "generated": true
     },
@@ -2013,12 +2033,32 @@
       "generated": true
     },
     {
+      "id": "gen-rss-1b0d3f6ab7",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "date": "2026-12-16",
+      "source": "Google DeepMind",
+      "companyIds": [
+        "google-deepmind"
+      ],
+      "generated": true
+    },
+    {
       "id": "gen-rss-486cd75f8f",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "date": "2026-12-16",
       "source": "Google DeepMind",
       "companyIds": [
         "google-deepmind"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-4c652b4198",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "date": "2026-12-16",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
       ],
       "generated": true
     },
