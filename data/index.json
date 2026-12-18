@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:36:26Z",
+  "generatedAt": "2026-12-18T12:12:13Z",
   "companies": [
     {
       "id": "01ai",
@@ -1955,6 +1955,32 @@
   ],
   "news": [
     {
+      "id": "gen-gh-e8af1d0433",
+      "title": "openai/openai-python v3.73.0",
+      "date": "2026-12-18",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-e86c773126",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "date": "2026-12-18",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-2521eacaea",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "date": "2026-12-17",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
       "id": "gen-rss-3bf7f4bcff",
       "title": "PerfectTed is making AI everyone’s advantage",
       "date": "2026-12-17",
@@ -1962,6 +1988,40 @@
       "companyIds": [
         "openai"
       ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-7379159793",
+      "title": "Global post-election report",
+      "date": "2026-12-17",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-824bc94222",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "date": "2026-12-17",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-826ff95d40",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "date": "2026-12-17",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-f4110be563",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "date": "2026-12-17",
+      "source": "Hugging Face",
+      "companyIds": [],
       "generated": true
     },
     {
@@ -2021,6 +2081,26 @@
       "source": "GitHub/openai/openai-python",
       "companyIds": [
         "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-hf-3e8f8d3eac",
+      "title": "Hugging Face model: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "date": "2026-12-16",
+      "source": "Hugging Face/mistralai",
+      "companyIds": [
+        "mistral"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-hf-5133a256bb",
+      "title": "Hugging Face model: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "date": "2026-12-16",
+      "source": "Hugging Face/mistralai",
+      "companyIds": [
+        "mistral"
       ],
       "generated": true
     },

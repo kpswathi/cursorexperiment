@@ -1,0 +1,14 @@
+{
+  "id": "gen-hf-5133a256bb",
+  "title": "Hugging Face model: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "date": "2026-12-16",
+  "summary": "Public model card for mistralai/NemoChonk-Nano-95B-A7B-Preview (model).",
+  "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "source": "Hugging Face/mistralai",
+  "companyIds": [
+    "mistral"
+  ],
+  "modelIds": [],
+  "sourceType": "huggingface",
+  "generated": true
+}
