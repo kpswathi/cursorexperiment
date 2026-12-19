@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-a6eef6c901",
+  "title": "openai/openai-python v3.74.0",
+  "date": "2026-12-18",
+  "summary": "## [3.74.0](https://github.com/openai/openai-python/compare/v3.73.0...v3.74.0) (2026-12-18)\n\n\n### Features\n\n* **api:** add Live speech eagerness, audio delegation and WebRTC video ([#4469](https://github.com/openai/openai-python/issues/4469)) ([e5c61a9](https://github.com/openai/openai-python/commit/e5c61a964e4c0a20a5018d2bbdc1d17c220ed327))\n* **api:** support Responses tool updates and preserve r",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}

@@ -1,0 +1,14 @@
+{
+  "id": "gen-rss-7937d54a3b",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "date": "2026-12-18",
+  "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "source": "OpenAI",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "rss",
+  "generated": true
+}

@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-ecce018825",
+  "title": "openai/openai-python v3.74.1",
+  "date": "2026-12-18",
+  "summary": "## [3.74.1](https://github.com/openai/openai-python/compare/v3.74.0...v3.74.1) (2026-12-18)\n\n\n### Performance Improvements\n\n* avoid copying growing text while draining Responses streams ([#4495](https://github.com/openai/openai-python/issues/4495)) ([0512170](https://github.com/openai/openai-python/commit/0512170184dd7b40a053c1330949388dbce9fd60))\n* avoid copying unused initial WebSocket metadata ",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}

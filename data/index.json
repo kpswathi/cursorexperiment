@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:12:13Z",
+  "generatedAt": "2026-12-19T11:39:11Z",
   "companies": [
     {
       "id": "01ai",
@@ -1955,10 +1955,118 @@
   ],
   "news": [
     {
+      "id": "gen-blog-1e81f7a864",
+      "title": "Expanding our safeguards on AI research",
+      "date": "2026-12-19",
+      "source": "Anthropic",
+      "companyIds": [
+        "anthropic"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-gh-a6eef6c901",
+      "title": "openai/openai-python v3.74.0",
+      "date": "2026-12-18",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
       "id": "gen-gh-e8af1d0433",
       "title": "openai/openai-python v3.73.0",
       "date": "2026-12-18",
       "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-gh-ecce018825",
+      "title": "openai/openai-python v3.74.1",
+      "date": "2026-12-18",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-2bce7c1a02",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "date": "2026-12-18",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-3aeade938f",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-73dd2a7b88",
+      "title": "Market beyond your means",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-7937d54a3b",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-82e2ef08ec",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-d0c14dbf5a",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-d7e1ba763c",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-d89c0cd582",
+      "title": "From better models to faster inference with Etched",
+      "date": "2026-12-18",
+      "source": "OpenAI",
       "companyIds": [
         "openai"
       ],
@@ -2669,6 +2777,16 @@
       "source": "OpenAI",
       "companyIds": [
         "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-d0e0c3863b",
+      "title": "Introducing Gemini Helium",
+      "date": "2026-12-08",
+      "source": "Google DeepMind",
+      "companyIds": [
+        "google-deepmind"
       ],
       "generated": true
     },

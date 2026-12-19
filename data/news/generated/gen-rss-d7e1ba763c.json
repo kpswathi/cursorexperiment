@@ -1,0 +1,14 @@
+{
+  "id": "gen-rss-d7e1ba763c",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "date": "2026-12-18",
+  "summary": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "source": "OpenAI",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "rss",
+  "generated": true
+}
