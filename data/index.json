@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:47:10Z",
+  "generatedAt": "2026-12-21T14:33:55Z",
   "companies": [
     {
       "id": "01ai",
@@ -1954,6 +1954,36 @@
     }
   ],
   "news": [
+    {
+      "id": "gen-rss-161319e6b5",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "date": "2026-12-21",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-6c6bf9729b",
+      "title": "Introducing OpenAI Voyager",
+      "date": "2026-12-21",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-f63c4d8b71",
+      "title": "The next generation of game development",
+      "date": "2026-12-21",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
     {
       "id": "gen-blog-1e81f7a864",
       "title": "Expanding our safeguards on AI research",
