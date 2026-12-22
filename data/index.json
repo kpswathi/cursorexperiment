@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:33:55Z",
+  "generatedAt": "2026-12-22T13:40:29Z",
   "companies": [
     {
       "id": "01ai",
@@ -1955,8 +1955,38 @@
   ],
   "news": [
     {
+      "id": "gen-blog-02568edd5c",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "date": "2026-12-22",
+      "source": "Anthropic",
+      "companyIds": [
+        "anthropic"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-blog-ab58cf1a13",
+      "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "date": "2026-12-22",
+      "source": "Anthropic",
+      "companyIds": [
+        "anthropic"
+      ],
+      "generated": true
+    },
+    {
       "id": "gen-rss-161319e6b5",
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "date": "2026-12-21",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-1c9692f315",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "date": "2026-12-21",
       "source": "OpenAI",
       "companyIds": [
@@ -1972,6 +2002,32 @@
       "companyIds": [
         "openai"
       ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-996a2b0ffa",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "date": "2026-12-21",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-a1a890e0b6",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "date": "2026-12-21",
+      "source": "Hugging Face",
+      "companyIds": [],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-d7185ea5b9",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "date": "2026-12-21",
+      "source": "Hugging Face",
+      "companyIds": [],
       "generated": true
     },
     {

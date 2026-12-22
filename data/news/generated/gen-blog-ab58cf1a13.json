@@ -1,0 +1,14 @@
+{
+  "id": "gen-blog-ab58cf1a13",
+  "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+  "date": "2026-12-22",
+  "summary": "Discovered on Anthropic (https://www.anthropic.com/news).",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+  "source": "Anthropic",
+  "companyIds": [
+    "anthropic"
+  ],
+  "modelIds": [],
+  "sourceType": "blog",
+  "generated": true
+}
