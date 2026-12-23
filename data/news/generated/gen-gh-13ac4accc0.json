@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-13ac4accc0",
+  "title": "openai/openai-python v3.76.1",
+  "date": "2026-12-23",
+  "summary": "## [3.76.1](https://github.com/openai/openai-python/compare/v3.76.0...v3.76.1) (2026-12-23)\n\n\n### Bug Fixes\n\n* **api:** remove source fields from project rate limits ([#4549](https://github.com/openai/openai-python/issues/4549)) ([bd0b6f5](https://github.com/openai/openai-python/commit/bd0b6f51b859466393fbefa0a4ec46d689efd795))",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}

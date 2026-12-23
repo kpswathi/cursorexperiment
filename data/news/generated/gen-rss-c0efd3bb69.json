@@ -1,0 +1,14 @@
+{
+  "id": "gen-rss-c0efd3bb69",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "date": "2026-12-22",
+  "summary": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "source": "OpenAI",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "rss",
+  "generated": true
+}

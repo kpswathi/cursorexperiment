@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:40:29Z",
+  "generatedAt": "2026-12-23T13:18:46Z",
   "companies": [
     {
       "id": "01ai",
@@ -1955,6 +1955,26 @@
   ],
   "news": [
     {
+      "id": "gen-gh-13ac4accc0",
+      "title": "openai/openai-python v3.76.1",
+      "date": "2026-12-23",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-gh-b63c75331f",
+      "title": "openai/openai-python v3.76.0",
+      "date": "2026-12-23",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
       "id": "gen-blog-02568edd5c",
       "title": "Piloting a speed limit on AI self-improvement",
       "date": "2026-12-22",
@@ -1971,6 +1991,56 @@
       "source": "Anthropic",
       "companyIds": [
         "anthropic"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-gh-a10f482df0",
+      "title": "openai/openai-python v3.75.0",
+      "date": "2026-12-22",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-28d968d7b7",
+      "title": "Opening an OpenAI Office in Canada",
+      "date": "2026-12-22",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-aeb6ccc70b",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "date": "2026-12-22",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-c0efd3bb69",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "date": "2026-12-22",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-f3e7113f70",
+      "title": "Bringing real-time security oversight to AI agents",
+      "date": "2026-12-22",
+      "source": "Google DeepMind",
+      "companyIds": [
+        "google-deepmind"
       ],
       "generated": true
     },

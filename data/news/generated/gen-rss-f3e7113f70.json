@@ -1,0 +1,14 @@
+{
+  "id": "gen-rss-f3e7113f70",
+  "title": "Bringing real-time security oversight to AI agents",
+  "date": "2026-12-22",
+  "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "source": "Google DeepMind",
+  "companyIds": [
+    "google-deepmind"
+  ],
+  "modelIds": [],
+  "sourceType": "rss",
+  "generated": true
+}
