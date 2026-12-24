@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:18:46Z",
+  "generatedAt": "2026-12-24T13:28:18Z",
   "companies": [
     {
       "id": "01ai",
@@ -1969,6 +1969,26 @@
       "title": "openai/openai-python v3.76.0",
       "date": "2026-12-23",
       "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-11af01232a",
+      "title": "A Sonnet for Another Machine",
+      "date": "2026-12-23",
+      "source": "OpenAI",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-47c8b33940",
+      "title": "Animating worlds",
+      "date": "2026-12-23",
+      "source": "OpenAI",
       "companyIds": [
         "openai"
       ],
