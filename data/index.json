@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:50:22Z",
+  "generatedAt": "2026-12-31T14:01:34Z",
   "companies": [
     {
       "id": "01ai",
@@ -1954,6 +1954,16 @@
     }
   ],
   "news": [
+    {
+      "id": "gen-gh-35c2b33afc",
+      "title": "openai/openai-python v3.77.0",
+      "date": "2026-12-30",
+      "source": "GitHub/openai/openai-python",
+      "companyIds": [
+        "openai"
+      ],
+      "generated": true
+    },
     {
       "id": "gen-rss-7ae5d5093d",
       "title": "Dedicated cryptanalysis safeguards for Gemini",

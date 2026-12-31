@@ -1,0 +1,14 @@
+{
+  "id": "gen-gh-35c2b33afc",
+  "title": "openai/openai-python v3.77.0",
+  "date": "2026-12-30",
+  "summary": "## [3.77.0](https://github.com/openai/openai-python/compare/v3.76.1...v3.77.0) (2026-12-29)\n\n\n### Compatibility notes\n\n* **Video inputs.** In stable and beta Responses requests, omit `prompt_cache_breakpoint` when you do not need it. The field remains optional, but type checkers now reject an explicit `None`.\n* **Model pagination.** On a Models page, `next_page_info()` still returns `None` for com",
+  "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+  "source": "GitHub/openai/openai-python",
+  "companyIds": [
+    "openai"
+  ],
+  "modelIds": [],
+  "sourceType": "github",
+  "generated": true
+}
