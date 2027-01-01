@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:01:34Z",
+  "generatedAt": "2027-01-01T14:41:01Z",
   "companies": [
     {
       "id": "01ai",
@@ -1955,6 +1955,16 @@
   ],
   "news": [
     {
+      "id": "gen-blog-42a70d6398",
+      "title": "Read post : Introducing Grok 5",
+      "date": "2027-01-01",
+      "source": "xAI",
+      "companyIds": [
+        "xai"
+      ],
+      "generated": true
+    },
+    {
       "id": "gen-gh-35c2b33afc",
       "title": "openai/openai-python v3.77.0",
       "date": "2026-12-30",
@@ -1962,6 +1972,14 @@
       "companyIds": [
         "openai"
       ],
+      "generated": true
+    },
+    {
+      "id": "gen-rss-5ad9c8e16b",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "date": "2026-12-30",
+      "source": "Hugging Face",
+      "companyIds": [],
       "generated": true
     },
     {

@@ -1,0 +1,14 @@
+{
+  "id": "gen-blog-42a70d6398",
+  "title": "Read post : Introducing Grok 5",
+  "date": "2027-01-01",
+  "summary": "Discovered on xAI (https://x.ai/news).",
+  "url": "https://x.ai/news/grok-5",
+  "source": "xAI",
+  "companyIds": [
+    "xai"
+  ],
+  "modelIds": [],
+  "sourceType": "blog",
+  "generated": true
+}
